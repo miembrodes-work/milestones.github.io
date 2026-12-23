@@ -1,10 +1,50 @@
 
-.milestone-table th{
+
+.main-contents {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10px;
+    background-color: white;
+}
+
+.main-contents h2 {
+    font-size: 150%;
+}
+
+.main-contents .milestone-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.main-contents .milestone-table th, 
+.main-contents .milestone-table td {
+    padding: 4px;
+    border: 1px solid #000;
+}
+
+.main-contents .milestone-table th{
     text-align: left;
     background-color: #f2f2f2;
 }
 
-.milestone-table th, .milestone-table td {
-    padding: 4px;
-    border: 1px solid #000;
+.main-contents .milestone-table td {
+    background-color: #fff;
+}
+
+
+@media (min-width: 768px) {
+    .main-contents {
+        width: 500px;
+        background-color: rgba(253, 227, 227, 0.8);
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (min-width: 1000px) {
+    .main-contents {
+        width: 1000px;
+        background-color: rgba(217, 255, 216, 0.6);
+    }
 }
