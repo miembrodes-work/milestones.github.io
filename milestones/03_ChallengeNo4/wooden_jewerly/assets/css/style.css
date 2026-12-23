@@ -1,0 +1,105 @@
+html {
+    font-size: 80%;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+h1, h2, h3, p, a {
+    font-weight: normal;
+    font-family: 'tsukushiakicho', Garamond, serif;
+}
+
+.page-title {
+    font-family: 'Noto Sans JP', serif;
+}
+
+.main-contents {
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+    margin: 20px 0;
+}
+
+/* 共通メニューのスタイル */
+.c-menu ul {
+    display: flex;
+    flex-direction: column;
+}
+
+.c-menu li {
+    display: block;
+    padding: 15px 20px;
+}
+
+.c-menu .c-link:hover{
+    text-decoration: underline;
+}
+
+.c-menu .c-link.c-viewing{
+    color: darkgreen;
+    font-weight: bold;
+}
+
+.c-menu .c-link.c-inactive{
+    color: #ddd;
+}
+
+.c-menu .c-link.c-inactive:hover{
+    text-decoration: none;
+}
+
+/* 共通フッターのスタイル */
+.c-footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.c-footer .c-page-title {
+    display: none;
+}
+
+.c-footer p {
+    margin: 5px 0;
+}
+
+/* レスポンシブデザイン PC表示に切替 */
+@media (min-width: 768px) {
+    html {
+        font-size: 100%;
+    }
+    /* 共通メニューを縦から横へ */
+    .c-menu ul {
+        flex-direction: row;
+    }
+
+    .c-footer {
+        width: 500px;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* フッターにページタイトルを表示 */
+    .c-footer .c-page-title {
+        display: block;
+    }
+
+    /* フッタのリンクを無効化 */
+    .c-footer a {
+        pointer-events: none;
+    }
+}
+
+/* レスポンシブデザイン PC表示（最大幅） */
+@media (min-width: 1016px) {
+    .c-footer {
+        width: 1000px;
+    }
+}

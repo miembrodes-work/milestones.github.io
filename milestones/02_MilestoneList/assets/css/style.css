@@ -1,0 +1,10 @@
+
+.milestone-table th{
+    text-align: left;
+    background-color: #f2f2f2;
+}
+
+.milestone-table th, .milestone-table td {
+    padding: 4px;
+    border: 1px solid #000;
+}

@@ -1,0 +1,159 @@
+/* ヘッダー Start */
+.header h1 {
+    font-size: 14pt;
+    text-align: center;
+    place-content: center;
+    background-color: #333;
+    color: white;
+    padding: 3px 15px;
+}
+
+.header .top-image {
+    position: relative;
+    /* heightでトップ画像の下部を調整 */
+    height: calc(100vw * 0.42);
+    overflow: hidden;
+}
+
+.header img {
+    position: relative;
+    /* topでトップ画像の上部を調整 */
+    top: calc(calc(100vw * 0.88) - 100vw);
+    width: 100%;
+    height: auto;
+}
+
+/* ヘッダー End */
+/* メインコンテンツ Start */
+.main-contents {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 50px;
+    margin: 40px 0;
+    place-self: center;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+    font-family: 'Work Sans', sans-serif;
+}
+
+.contents-block {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 40px;
+}
+
+.contents-block .block-title {
+    text-align: center;
+    margin-bottom: 10px;
+    text-decoration: underline 1px solid #000;
+    text-underline-offset: 10px;
+}
+
+.concept {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    column-gap: 30px;
+    place-self: center;
+}
+
+.concept .profile-image {
+    display: flex;
+    justify-content: center;
+}
+
+.concept .profile-image img {
+    width: 150px;
+    height: auto;
+    border-radius: 50%;
+}
+
+.concept .introduce h3 {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.concept .introduce {
+    margin-top: 10px;
+    padding: 0 20px;
+}
+
+.bicycle {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+    place-self: center;
+}
+
+.bicycle img {
+    width: 100%;
+    height: auto;
+}
+
+.bicycle .topic-title {
+    font-weight: bold;
+    margin: 10px 0 5px;
+    text-align: center;
+}
+
+.bicycle .topic-description {
+    text-align: center;
+    font-size: 14px;
+}
+
+/* メインコンテンツ End */
+/* 中幅用スタイルシート */
+@media (min-width: 768px) {
+    .main-contents {
+        width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }    
+    /* メインコンテンツ Start */
+    .concept {
+        width: 450px;
+    }
+
+    .concept .introduce {
+        padding: 0;
+    }
+
+    .bicycle {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 15px;
+    }
+    /* メインコンテンツ End */
+}
+/* 大幅用スタイルシート */
+@media (min-width: 1016px) {
+    .main-contents {
+        width: 1000px;
+    }
+
+    /* メインコンテンツ Start */
+    .concept {
+        /* 紹介文の改行はwidthで調整 */
+        width: 620px;
+        grid-template-columns: 150px 1fr;
+        column-gap: 20px;
+    }
+
+    .concept .profile-image img {
+        width: 100%;
+    }
+
+    .concept .introduce h3 {
+        text-align: left;
+    }
+
+    .bicycle {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 15px;
+        place-self: center;
+    }
+    /* メインコンテンツ End */
+}
