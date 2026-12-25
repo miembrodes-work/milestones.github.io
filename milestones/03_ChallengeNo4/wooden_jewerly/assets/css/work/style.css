@@ -25,7 +25,9 @@ h1 {
     background-color: #f9f9f9;
 }
 
-
+.index {
+    font-family: "Noto Sans JP", serif;
+}
 
 .index, .detail {
     padding: 50px;
@@ -48,24 +50,21 @@ h1 {
 }
 
 
-
-.detail .block-data {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 10px;
+.detail {
+    font-family: "Noto Sans JP", serif;
 }
 
-.detail .block-data div {
+.detail .container {
     display: grid;
     grid-template-columns: 1fr;
 }
 
-.detail .block-data div:first-child {
+.detail .right-details {
     border-bottom: 1px solid #000;
     padding-bottom: 10px;
 }
 
-.detail .block-data b {
+.detail b {
     display: block;
 }
 
@@ -99,15 +98,18 @@ h1 {
         gap: 20px;
     }
 
-    .detail .block-data {
-        grid-template-columns: 1fr 1fr;
+    .detail .container {
+        grid-template-columns: 40% 60%;
     }
 
-    .detail .block-data div:first-child {
+    .detail .right-details {
         border: 0;
         border-right: 1px solid #000;
         padding-bottom: 0px;
     }
 
+    .detail .left-details {
+        padding-left: 50px;
+    }
     /* メインコンテンツ End */
 }

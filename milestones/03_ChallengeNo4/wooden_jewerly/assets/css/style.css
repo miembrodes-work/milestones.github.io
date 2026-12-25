@@ -8,7 +8,7 @@ img {
 }
 
 /* 共通メニューのスタイル Start */
-.c-header {
+.c-header a {
     font-weight: normal;
     font-family: 'tsukushiakicho', Garamond, serif;
 }
@@ -46,6 +46,11 @@ img {
 }
 /* 共通メニューのスタイル End */
 /* 共通フッターのスタイル Start */
+.c-footer a {
+    font-weight: normal;
+    font-family: 'tsukushiakicho', Garamond, serif;
+}
+
 .c-footer {
     width: 100%;
     display: flex;

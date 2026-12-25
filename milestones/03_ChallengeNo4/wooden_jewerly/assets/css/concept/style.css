@@ -50,6 +50,7 @@ main > section {
     grid-template-columns: 1fr;
     column-gap: 30px;
     place-self: center;
+    font-family: "Noto Sans JP", serif;
 }
 
 .concept img {
@@ -75,6 +76,7 @@ main > section {
     grid-template-columns: 1fr;
     row-gap: 20px;
     place-self: center;
+    font-family: "Noto Sans JP", serif;
 }
 
 .bicycle img {
