@@ -7,23 +7,12 @@ img {
     height: auto;
 }
 
-h1, h2, h3, p, a {
+/* 共通メニューのスタイル Start */
+.c-header {
     font-weight: normal;
     font-family: 'tsukushiakicho', Garamond, serif;
 }
 
-.page-title {
-    font-family: 'Noto Sans JP', serif;
-}
-
-.main-contents {
-    display: flex;
-    flex-direction: column;
-    row-gap: 40px;
-    margin: 20px 0;
-}
-
-/* 共通メニューのスタイル */
 .c-menu ul {
     display: flex;
     flex-direction: column;
@@ -32,6 +21,11 @@ h1, h2, h3, p, a {
 .c-menu li {
     display: block;
     padding: 15px 20px;
+    line-height: 20px;
+}
+
+.c-menu .c-page-title {
+    font-family: 'Noto Sans JP', serif;
 }
 
 .c-menu .c-link:hover{
@@ -50,8 +44,8 @@ h1, h2, h3, p, a {
 .c-menu .c-link.c-inactive:hover{
     text-decoration: none;
 }
-
-/* 共通フッターのスタイル */
+/* 共通メニューのスタイル End */
+/* 共通フッターのスタイル Start */
 .c-footer {
     width: 100%;
     display: flex;
@@ -61,13 +55,14 @@ h1, h2, h3, p, a {
 }
 
 .c-footer .c-page-title {
+    font-family: 'Noto Sans JP', serif;
     display: none;
 }
 
-.c-footer p {
+.c-footer span {
     margin: 5px 0;
 }
-
+/* 共通フッターのスタイル End */
 /* レスポンシブデザイン PC表示に切替 */
 @media (min-width: 768px) {
     html {

@@ -1,35 +1,52 @@
+h1, h2, h3, p, a {
+    font-weight: normal;
+    font-family: 'tsukushiakicho', Garamond, serif;
+}
+
 /* メインコンテンツのスタイル */
-.contents-block {
+main > section {
     display: grid;
     grid-template-columns: 1fr;
     grid-auto-flow: dense;
     row-gap: 40px;
+    margin-bottom: 40px;
 }
 
-.contents-block-text {
+article {
     padding: 0 40px;
     place-content: center;
 }
 
+article h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+article h2 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
 /* メインコンテンツ End */
 @media (min-width: 768px) {
-    .main-contents {
+    main {
         width: 500px;
         margin-left: auto;
         margin-right: auto;
     }
 }
+
 /* 大幅用スタイルシート */
 @media (min-width: 1016px) {
-    .main-contents {
+    main {
         width: 1000px;
     }
 
-    .contents-block {
+    main > section {
         grid-template-columns: 1fr 1fr;
     }
 
-    .contents-block.reverse .contents-block-text {
+    section.reverse article {
         order: -1;
     }
 }

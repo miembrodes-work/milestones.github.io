@@ -1,21 +1,11 @@
 /* ヘッダー Start */
-.header h1 {
-    font-size: 14pt;
-    text-align: center;
-    place-content: center;
-    background-color: #333;
-    color: white;
-    padding: 3px 15px;
-}
-
-.header .top-image {
-    position: relative;
+.top-image {
     /* heightでトップ画像の下部を調整 */
     height: calc(100vw * 0.42);
     overflow: hidden;
 }
 
-.header img {
+.top-image img {
     position: relative;
     /* topでトップ画像の上部を調整 */
     top: calc(calc(100vw * 0.88) - 100vw);
@@ -25,7 +15,21 @@
 
 /* ヘッダー End */
 /* メインコンテンツ Start */
-.main-contents {
+
+h1, h2, h3 {
+    font-weight: bold;
+    font-family: 'Work Sans', sans-serif;
+}
+
+h1 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 10px;
+    text-decoration: underline 1px solid #000;
+    text-underline-offset: 10px;
+}
+
+main {
     width: 100%;
     display: grid;
     grid-template-columns: 1fr;
@@ -34,22 +38,10 @@
     place-self: center;
 }
 
-h1, h2, h3 {
-    font-weight: bold;
-    font-family: 'Work Sans', sans-serif;
-}
-
-.contents-block {
-    display: grid;
-    grid-template-columns: 1fr;
+main > section {
+    display: flex;
+    flex-direction: column;
     row-gap: 40px;
-}
-
-.contents-block .block-title {
-    text-align: center;
-    margin-bottom: 10px;
-    text-decoration: underline 1px solid #000;
-    text-underline-offset: 10px;
 }
 
 .concept {
@@ -60,18 +52,15 @@ h1, h2, h3 {
     place-self: center;
 }
 
-.concept .profile-image {
-    display: flex;
-    justify-content: center;
-}
-
-.concept .profile-image img {
+.concept img {
     width: 150px;
     height: auto;
     border-radius: 50%;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.concept .introduce h3 {
+.concept .introduce h2 {
     text-align: center;
     margin: 10px 0;
 }
@@ -93,21 +82,21 @@ h1, h2, h3 {
     height: auto;
 }
 
-.bicycle .topic-title {
+.bicycle h2 {
+    font-size: 1.2rem;
     font-weight: bold;
     margin: 10px 0 5px;
     text-align: center;
 }
 
-.bicycle .topic-description {
+.bicycle p {
     text-align: center;
-    font-size: 14px;
 }
 
 /* メインコンテンツ End */
 /* 中幅用スタイルシート */
 @media (min-width: 768px) {
-    .main-contents {
+    main {
         width: 500px;
         margin-left: auto;
         margin-right: auto;
@@ -129,7 +118,7 @@ h1, h2, h3 {
 }
 /* 大幅用スタイルシート */
 @media (min-width: 1016px) {
-    .main-contents {
+    main {
         width: 1000px;
     }
 
@@ -145,15 +134,13 @@ h1, h2, h3 {
         width: 100%;
     }
 
-    .concept .introduce h3 {
+    .concept .introduce h2 {
         text-align: left;
     }
 
     .bicycle {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
-        column-gap: 15px;
-        place-self: center;
     }
     /* メインコンテンツ End */
 }
